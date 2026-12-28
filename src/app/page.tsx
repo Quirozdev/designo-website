@@ -1,7 +1,7 @@
 export default function Home() {
   return (
     <div>
-      <p className="text-dark-grey text-preset-1">
+      <p className="text-dark-grey text-preset-4">
         Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Phasellus
         hendrerit. Pellentesque aliquet nibh nec urna. In nisi neque, aliquet
         vel, dapibus id, mattis vel, nisi. Sed pretium, ligula sollicitudin

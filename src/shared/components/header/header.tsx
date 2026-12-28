@@ -1,0 +1,56 @@
+"use client";
+
+import MobileMenu from "@/shared/components/header/mobile-menu";
+import NavLink from "@/shared/components/header/nav-link";
+import Logo from "@/shared/components/logo";
+import { useInertBackground } from "@/shared/hooks/use-inert-background";
+import { useKeyDown } from "@/shared/hooks/use-key-down";
+import { useRemoveVerticalScrolling } from "@/shared/hooks/use-remove-vertical-scrolling";
+import { useCallback, useState } from "react";
+
+export default function Header() {
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
+  const hideMobileMenu = useCallback(() => {
+    setIsMobileMenuOpen(false);
+  }, []);
+
+  useKeyDown({
+    key: "Escape",
+    onKeyDown: () => {
+      if (!isMobileMenuOpen) return;
+      hideMobileMenu();
+    },
+  });
+
+  useInertBackground({ shouldBeInert: isMobileMenuOpen });
+
+  useRemoveVerticalScrolling({ shouldRemove: isMobileMenuOpen });
+
+  return (
+    <header className="relative flex items-center justify-between py-9 md:py-16">
+      <Logo />
+      <nav className="hidden items-center gap-x-10.5 md:flex">
+        <NavLink
+          href="/company"
+          label="Company"
+          className="text-dark-grey text-sm"
+        />
+        <NavLink
+          href="/locations"
+          label="Locations"
+          className="text-dark-grey text-sm"
+        />
+        <NavLink
+          href="/contact"
+          label="Contact"
+          className="text-dark-grey text-sm"
+        />
+      </nav>
+      <MobileMenu
+        isOpen={isMobileMenuOpen}
+        onChange={() => setIsMobileMenuOpen((curr) => !curr)}
+      />
+    </header>
+  );
+}
