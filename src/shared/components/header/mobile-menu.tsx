@@ -39,7 +39,7 @@ export default function MobileMenu({ isOpen, onChange }: Props) {
         inert={!isOpen}
         className={cn(
           "absolute top-full -left-6 -z-10 flex min-h-dvh w-screen flex-col opacity-0 transition-opacity duration-700 ease-in-out md:-left-10",
-          isOpen && "z-10 opacity-100",
+          isOpen && "z-50 opacity-100",
         )}
       >
         <nav className="flex flex-col gap-y-8 bg-black px-6 py-12">
