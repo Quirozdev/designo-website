@@ -1,9 +1,11 @@
+import SkillsSection from "@/features/home/components/skills/skills-section";
 import ProjectsCategoriesSection from "@/shared/components/project-categories/projects-categories-section";
 
 export default function Home() {
   return (
-    <div>
+    <>
       <ProjectsCategoriesSection />
-    </div>
+      <SkillsSection />
+    </>
   );
 }
