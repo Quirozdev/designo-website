@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${jost.variable} h-full antialiased`}>
-      <body className="min-h-dvh px-6 md:px-10">
+      <body className="min-h-dvh">
         <Header />
         <main className="mx-auto flex max-w-6xl flex-col gap-y-30 xl:gap-y-40">
           {children}

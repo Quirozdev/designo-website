@@ -2,7 +2,7 @@ import ProjectCategory from "@/shared/components/project-categories/project-cate
 
 export default function ProjectsCategoriesSection() {
   return (
-    <section className="grid grid-cols-1 gap-y-6 xl:grid-cols-2 xl:grid-rows-2 xl:gap-x-6 xl:[&>*:first-child]:row-span-full">
+    <section className="grid grid-cols-1 gap-y-6 px-6 md:px-10 xl:grid-cols-2 xl:grid-rows-2 xl:gap-x-6 xl:[&>*:first-child]:row-span-full">
       <ProjectCategory
         title="Web Design"
         href="/web-design"

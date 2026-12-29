@@ -2,7 +2,7 @@ import Skill from "@/features/home/components/skills/skill";
 
 export default function SkillsSection() {
   return (
-    <section className="flex flex-col gap-y-20 md:gap-y-8 xl:flex-row xl:gap-x-7.5">
+    <section className="flex flex-col gap-y-20 px-6 md:gap-y-8 md:px-10 xl:flex-row xl:gap-x-7.5">
       <Skill
         iconSrc="/images/home/desktop/illustration-passionate.svg"
         alt="Someone painting in a tablet with a cup of coffee"
