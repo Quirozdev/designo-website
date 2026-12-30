@@ -7,7 +7,12 @@ interface Props extends ComponentProps<"span"> {
   label: string;
 }
 
-export default function NavLink({ href, label, className, ...props }: Props) {
+export default function UnderlinedLink({
+  href,
+  label,
+  className,
+  ...props
+}: Props) {
   return (
     <Link href={href} className="w-fit">
       <span

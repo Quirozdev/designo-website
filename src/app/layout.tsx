@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Jost } from "next/font/google";
 import "./globals.css";
 import Header from "@/shared/components/header/header";
+import Footer from "@/shared/components/footer/footer";
 
 const jost = Jost({
   variable: "--font-jost",
@@ -21,6 +22,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main className="mx-auto flex max-w-6xl flex-col gap-y-30 xl:gap-y-40">
           {children}
         </main>
+        <Footer />
       </body>
     </html>
   );

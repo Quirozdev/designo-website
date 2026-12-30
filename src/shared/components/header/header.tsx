@@ -1,7 +1,7 @@
 "use client";
 
 import MobileMenu from "@/shared/components/header/mobile-menu";
-import NavLink from "@/shared/components/header/nav-link";
+import UnderlinedLink from "@/shared/components/underlined-link";
 import Logo from "@/shared/components/logo";
 import { useInertBackground } from "@/shared/hooks/use-inert-background";
 import { useKeyDown } from "@/shared/hooks/use-key-down";
@@ -31,17 +31,17 @@ export default function Header() {
     <header className="relative mx-auto flex max-w-6xl items-center justify-between px-6 py-9 md:px-10 md:py-16">
       <Logo type="dark" />
       <nav className="hidden items-center gap-x-10.5 md:flex">
-        <NavLink
+        <UnderlinedLink
           href="/company"
           label="Company"
           className="text-dark-grey text-sm"
         />
-        <NavLink
+        <UnderlinedLink
           href="/locations"
           label="Locations"
           className="text-dark-grey text-sm"
         />
-        <NavLink
+        <UnderlinedLink
           href="/contact"
           label="Contact"
           className="text-dark-grey text-sm"

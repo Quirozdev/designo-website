@@ -1,4 +1,4 @@
-import NavLink from "@/shared/components/header/nav-link";
+import UnderlinedLink from "@/shared/components/underlined-link";
 import { cn } from "@/shared/utils/cn";
 import Image from "next/image";
 
@@ -43,9 +43,9 @@ export default function MobileMenu({ isOpen, onChange }: Props) {
         )}
       >
         <nav className="flex flex-col gap-y-8 bg-black px-6 py-12">
-          <NavLink href="/company" label="Our Company" />
-          <NavLink href="/locations" label="Locations" />
-          <NavLink href="/contact" label="Contact" />
+          <UnderlinedLink href="/company" label="Our Company" />
+          <UnderlinedLink href="/locations" label="Locations" />
+          <UnderlinedLink href="/contact" label="Contact" />
         </nav>
         <div className="flex-1 bg-black opacity-50" onClick={onChange}></div>
       </div>
