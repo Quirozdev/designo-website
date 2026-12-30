@@ -9,7 +9,7 @@ export default function Footer() {
   return (
     <footer className="mt-64 bg-black px-6 py-16 md:mt-80 md:px-10">
       <LetsTalkSection className="-mt-60 mb-16 md:-mt-80 xl:-mt-68" />
-      <div className="max-w-6-xl mx-auto flex flex-col gap-y-10">
+      <div className="mx-auto flex max-w-6xl flex-col gap-y-10">
         <div className="flex flex-col items-center gap-y-8 md:flex-row md:justify-between">
           <Logo type="light" />
           <Separator className="md:hidden" />

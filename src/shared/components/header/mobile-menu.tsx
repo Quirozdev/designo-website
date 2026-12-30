@@ -39,7 +39,7 @@ export default function MobileMenu({ isOpen, onChange }: Props) {
         id="mobile-navigation"
         inert={!isOpen}
         className={cn(
-          "absolute top-full left-0 z-50 flex min-h-dvh w-screen flex-col opacity-0 transition-opacity duration-700 ease-in-out md:-left-10",
+          "absolute top-full left-0 z-50 flex min-h-dvh w-full flex-col opacity-0 transition-opacity duration-700 ease-in-out md:-left-10",
           isOpen && "opacity-100",
         )}
       >
