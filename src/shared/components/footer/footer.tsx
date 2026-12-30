@@ -2,6 +2,7 @@ import UnderlinedLink from "@/shared/components/underlined-link";
 import Logo from "@/shared/components/logo";
 import Separator from "@/shared/components/separator";
 import SocialMediaSection from "@/shared/components/footer/social-media-section";
+import { LINKS } from "@/core/config/navigation.config";
 
 export default function Footer() {
   return (
@@ -11,21 +12,16 @@ export default function Footer() {
           <Logo type="light" />
           <Separator className="md:hidden" />
           <div className="flex flex-col items-center gap-y-8 text-center md:flex-row md:gap-x-10.5">
-            <UnderlinedLink
-              href="/company"
-              label="Company"
-              className="text-sm"
-            />
-            <UnderlinedLink
-              href="/locations"
-              label="Locations"
-              className="text-sm"
-            />
-            <UnderlinedLink
-              href="/contact"
-              label="Contact"
-              className="text-sm"
-            />
+            {LINKS.map((link) => {
+              return (
+                <UnderlinedLink
+                  key={link.href}
+                  href={link.href}
+                  label={link.label}
+                  className="text-sm"
+                />
+              );
+            })}
           </div>
         </div>
         <Separator className="hidden md:block" />
