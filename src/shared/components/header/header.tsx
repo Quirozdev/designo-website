@@ -29,7 +29,7 @@ export default function Header() {
 
   return (
     <header className="relative mx-auto flex max-w-6xl items-center justify-between px-6 py-9 md:px-10 md:py-16">
-      <Logo />
+      <Logo type="dark" />
       <nav className="hidden items-center gap-x-10.5 md:flex">
         <NavLink
           href="/company"
