@@ -29,7 +29,7 @@ export default function Header() {
   useRemoveVerticalScrolling({ shouldRemove: isMobileMenuOpen });
 
   return (
-    <header className="sticky top-0 z-50 mx-auto flex max-w-6xl items-center justify-between bg-white px-6 py-5 md:px-10 md:py-6">
+    <header className="sticky top-0 z-50 mx-auto flex w-full max-w-6xl items-center justify-between bg-white px-6 py-5 md:px-10 md:py-6">
       <Logo type="dark" />
       <nav className="hidden items-center gap-x-10.5 md:flex">
         {LINKS.map((link) => {
