@@ -7,9 +7,9 @@ import LetsTalkSection from "@/shared/components/footer/lets-talk-section";
 
 export default function Footer() {
   return (
-    <footer className="mt-64 bg-black px-6 py-16 md:mt-80 md:px-10">
-      <LetsTalkSection className="-mt-60 mb-16 md:-mt-80 xl:-mt-68" />
-      <div className="mx-auto flex max-w-6xl flex-col gap-y-10">
+    <footer className="mt-64 bg-black py-16 md:mt-80">
+      <LetsTalkSection className="mx-6 -mt-60 mb-16 md:mx-10 md:-mt-80 xl:mx-auto xl:-mt-68 xl:max-w-268" />
+      <div className="mx-auto flex max-w-6xl flex-col gap-y-10 px-6 md:px-10">
         <div className="flex flex-col items-center gap-y-8 md:flex-row md:justify-between">
           <Logo type="light" />
           <Separator className="md:hidden" />
