@@ -10,7 +10,10 @@ const jost = Jost({
 });
 
 export const metadata: Metadata = {
-  title: "Designo",
+  title: {
+    template: "%s | Designo",
+    default: "Designo",
+  },
   description: "Designo multi-page website",
 };
 
