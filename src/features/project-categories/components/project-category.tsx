@@ -1,13 +1,9 @@
-import ArtDirectedImage, {
-  ArtDirectedImageProps,
-} from "@/shared/components/art-directed-image";
+import { type ProjectCategory } from "@/features/project-categories/types/project-categories.types";
+import ArtDirectedImage from "@/shared/components/art-directed-image";
 import Image from "next/image";
 import Link from "next/link";
 
-interface Props extends ArtDirectedImageProps {
-  title: string;
-  href: string;
-}
+type Props = ProjectCategory;
 
 export default function ProjectCategory({
   title,
