@@ -2,10 +2,12 @@ import WebDesignProjectsSection from "@/features/web-design/components/web-desig
 import { webDesignProjects } from "@/features/web-design/data/web-design";
 import ProjectsCategoriesSection from "@/features/project-categories/components/projects-categories-section";
 import { projectCategories } from "@/features/project-categories/data/project-categories";
+import HeroSection from "@/features/web-design/components/hero-section";
 
 export default function Page() {
   return (
     <>
+      <HeroSection />
       <WebDesignProjectsSection webDesignProjects={webDesignProjects} />
       <ProjectsCategoriesSection
         projectCategories={projectCategories.filter(
