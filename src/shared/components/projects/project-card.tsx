@@ -1,9 +1,9 @@
-import { type WebDesignProject } from "@/features/web-design/types/web-design.types";
+import { Project } from "@/shared/types/project.types";
 import Image from "next/image";
 
-type Props = WebDesignProject;
+type Props = Project;
 
-export default function WebDesignProject({ img, title, description }: Props) {
+export default function ProjectCard({ img, title, description }: Props) {
   return (
     <article className="bg-light-peach/20 hover:bg-peach group flex cursor-pointer flex-col gap-x-8 gap-y-8 rounded-2xl md:max-h-77.5 md:flex-row xl:max-h-none xl:flex-col">
       <Image

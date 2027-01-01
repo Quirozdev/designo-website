@@ -1,4 +1,4 @@
-export interface WebDesignProject {
+export interface Project {
   img: {
     src: string;
     alt: string;
