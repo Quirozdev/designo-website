@@ -1,6 +1,6 @@
-import { WebDesignProject } from "@/features/web-design/types/web-design.types";
+import { Project } from "@/shared/types/project.types";
 
-export const webDesignProjects: WebDesignProject[] = [
+export const webDesignProjects: Project[] = [
   {
     img: {
       src: "/images/web-design/desktop/image-express.jpg",
