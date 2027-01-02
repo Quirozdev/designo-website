@@ -1,4 +1,4 @@
-import Button from "@/shared/components/button";
+import LinkButton from "@/shared/components/link-button";
 import { cn } from "@/shared/utils/cn";
 import Image from "next/image";
 import { ComponentProps } from "react";
@@ -30,7 +30,9 @@ export default function LetsTalkSection({ className, ...props }: Props) {
           our expertise can help your business grow.
         </p>
       </div>
-      <Button className="z-10">Get in Touch</Button>
+      <LinkButton href="/contact" className="z-10">
+        Get in Touch
+      </LinkButton>
     </section>
   );
 }

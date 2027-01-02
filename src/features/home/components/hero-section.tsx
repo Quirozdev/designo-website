@@ -1,4 +1,4 @@
-import Button from "@/shared/components/button";
+import LinkButton from "@/shared/components/link-button";
 import Image from "next/image";
 
 export default function HeroSection() {
@@ -22,7 +22,7 @@ export default function HeroSection() {
             experiences. Find out more about our services.
           </p>
         </div>
-        <Button>Learn More</Button>
+        <LinkButton href="/about">Learn More</LinkButton>
       </div>
       <Image
         src="/images/home/desktop/image-hero-phone.png"
