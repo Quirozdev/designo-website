@@ -1,12 +1,13 @@
 import ArtDirectedImage, {
   ArtDirectedImageProps,
 } from "@/shared/components/art-directed-image";
-import ArtDirectedSVG from "@/shared/components/art-directed-svg";
+import { cn } from "@/shared/utils/cn";
 import Image from "next/image";
 
 interface Props extends ArtDirectedImageProps {
   title: string;
   descriptions: string[];
+  imgDirection?: "left" | "right";
 }
 
 export default function AboutSection({
@@ -16,16 +17,27 @@ export default function AboutSection({
   desktop,
   title,
   descriptions,
+  imgDirection = "left",
 }: Props) {
   return (
-    <section className="bg-light-peach/20 flex flex-col overflow-hidden md:mx-10 md:rounded-2xl xl:flex-row xl:items-center">
+    <section
+      className={cn(
+        "bg-light-peach/20 flex flex-col overflow-hidden md:mx-10 md:rounded-2xl xl:items-center",
+        imgDirection === "left" && "xl:flex-row",
+        imgDirection === "right" && "xl:flex-row-reverse",
+      )}
+    >
       <ArtDirectedImage
         alt={alt}
         sizes="(min-width: 80rem) 476px, (min-width: 48rem) 100%, 100vw"
         mobile={mobile}
         tablet={tablet}
         desktop={desktop}
-        className="min-w-fit md:rounded-t-2xl xl:min-h-160 xl:rounded-none xl:rounded-l-2xl"
+        className={cn(
+          "min-w-fit md:rounded-t-2xl xl:min-h-160 xl:rounded-none",
+          imgDirection === "left" && "xl:rounded-l-2xl",
+          imgDirection === "right" && "xl:rounded-r-2xl",
+        )}
         pictureClassName="z-10"
       />
       <div className="relative flex flex-col gap-y-6 px-6 py-20 text-center md:px-15 md:py-17 xl:text-left">
