@@ -1,4 +1,4 @@
-import LocationLinkCard from "@/features/locations/components/location-link-card";
+import LocationCard from "@/features/locations/components/location-card";
 import { Location } from "@/features/locations/types/locations.types";
 
 interface Props {
@@ -7,13 +7,13 @@ interface Props {
 
 export default function LocationsSection({ locations }: Props) {
   return (
-    <section className="flex flex-col gap-y-12 px-3 md:gap-y-20 xl:flex-row xl:gap-x-7.5">
-      {locations.map((location) => {
+    <section className="flex flex-col gap-y-10 md:gap-y-40 md:px-10 xl:gap-y-8">
+      {locations.map((location, i) => {
         return (
-          <LocationLinkCard
+          <LocationCard
             key={location.country}
-            iconSrc={location.iconSrc}
-            country={location.country}
+            {...location}
+            mapDirection={i % 2 === 0 ? "right" : "left"}
           />
         );
       })}

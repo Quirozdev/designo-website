@@ -1,4 +1,5 @@
-import LocationCard from "@/features/locations/components/location-card";
+import LocationsSection from "@/features/locations/components/locations-section";
+import { locations } from "@/features/locations/data/locations";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -8,7 +9,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <LocationCard />
+      <LocationsSection locations={locations} />
     </>
   );
 }
