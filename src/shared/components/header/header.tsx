@@ -30,7 +30,7 @@ export default function Header() {
 
   return (
     <header className="bg-white">
-      <div className="sticky top-0 z-50 mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-5 md:px-10 md:py-6">
+      <div className="sticky top-0 z-1001 mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-5 md:px-10 md:py-6">
         <Logo type="dark" />
         <nav className="hidden items-center gap-x-10.5 md:flex">
           {LINKS.map((link) => {
