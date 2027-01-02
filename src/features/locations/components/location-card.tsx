@@ -34,7 +34,7 @@ export default function LocationCard({
             alt=""
             width={584}
             height={584}
-            className="absolute -top-20 -right-20 md:-top-92 md:left-0 xl:-top-32 xl:right-20"
+            className="absolute -top-20 -right-20 md:-top-92 md:right-0 xl:-top-80 xl:right-20"
           />
           <p className="text-preset-4 text-dark-grey flex flex-col text-center md:flex-1 md:text-left">
             <span className="font-bold">{ubication.office}</span>
