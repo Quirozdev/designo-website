@@ -4,16 +4,19 @@ import { cn } from "@/shared/utils/cn";
 import Image from "next/image";
 
 interface Props extends Location {
+  id: string;
   mapDirection?: "left" | "right";
 }
 
 export default function LocationCard({
+  id,
   ubication,
   contact,
   mapDirection = "right",
 }: Props) {
   return (
     <div
+      id={id}
       className={cn(
         "flex flex-col overflow-hidden md:gap-y-8 md:px-10 xl:gap-x-8",
         mapDirection === "left" && "xl:flex-row",
