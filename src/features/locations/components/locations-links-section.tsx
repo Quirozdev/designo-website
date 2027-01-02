@@ -9,7 +9,9 @@ export default function LocationsLinksSection({ locations }: Props) {
   return (
     <section className="flex flex-col gap-y-12 px-3 md:gap-y-20 xl:flex-row xl:gap-x-7.5">
       {locations.map((location) => {
-        return <LocationLinkCard key={location.country} {...location} />;
+        return (
+          <LocationLinkCard key={location.ubication.country} {...location} />
+        );
       })}
     </section>
   );

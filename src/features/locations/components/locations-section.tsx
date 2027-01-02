@@ -11,7 +11,7 @@ export default function LocationsSection({ locations }: Props) {
       {locations.map((location, i) => {
         return (
           <LocationCard
-            key={location.country}
+            key={location.ubication.country}
             {...location}
             mapDirection={i % 2 === 0 ? "right" : "left"}
           />

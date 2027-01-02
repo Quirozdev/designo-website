@@ -1,7 +1,9 @@
 export interface Location {
   iconSrc: string;
-  country: string;
   ubication: {
+    country: string;
+    lat: number;
+    lng: number;
     office: string;
     line1: string;
     line2: string;

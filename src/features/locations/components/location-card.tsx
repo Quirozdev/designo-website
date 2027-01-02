@@ -8,7 +8,6 @@ interface Props extends Location {
 }
 
 export default function LocationCard({
-  country,
   ubication,
   contact,
   mapDirection = "right",
@@ -21,10 +20,10 @@ export default function LocationCard({
         mapDirection === "right" && "xl:flex-row-reverse",
       )}
     >
-      <Map lat={51.505} lng={-0.09} label="Canada" />
+      <Map lat={ubication.lat} lng={ubication.lng} label="Canada" />
       <div className="bg-light-peach/15 flex w-full flex-col items-center gap-y-6 px-6 py-20 md:items-start md:rounded-2xl md:px-19 md:py-22">
         <h2 className="text-peach text-center text-[32px] leading-9 font-medium md:text-left md:text-[40px] md:leading-12">
-          {country}
+          {ubication.country}
         </h2>
         <div className="relative flex w-full flex-col gap-y-6 md:flex-row">
           <Image
