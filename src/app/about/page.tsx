@@ -1,6 +1,6 @@
 import AboutSection from "@/features/about/components/about-section";
 import HeroSection from "@/features/about/components/hero-section";
-import LocationsSection from "@/features/locations/components/locations-section";
+import LocationsLinksSection from "@/features/locations/components/locations-links-section";
 import { locations } from "@/features/locations/data/locations";
 import { Metadata } from "next";
 
@@ -36,7 +36,7 @@ export default function Page() {
         }}
         imgDirection="left"
       />
-      <LocationsSection locations={locations} />
+      <LocationsLinksSection locations={locations} />
       <AboutSection
         title="The real deal"
         descriptions={[
