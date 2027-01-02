@@ -1,5 +1,7 @@
 import AboutSection from "@/features/about/components/about-section";
 import HeroSection from "@/features/about/components/hero-section";
+import LocationsSection from "@/features/locations/components/locations-section";
+import { locations } from "@/features/locations/data/locations";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -33,6 +35,7 @@ export default function Page() {
           height: 640,
         }}
       />
+      <LocationsSection locations={locations} />
     </>
   );
 }
