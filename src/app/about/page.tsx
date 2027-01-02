@@ -34,8 +34,33 @@ export default function Page() {
           width: 476,
           height: 640,
         }}
+        imgDirection="left"
       />
       <LocationsSection locations={locations} />
+      <AboutSection
+        title="The real deal"
+        descriptions={[
+          "As strategic partners in our clients’ businesses, we are ready to take on any challenge as our own. Solving real problems require empathy and collaboration, and we strive to bring a fresh perspective to every opportunity. We make design and technology more accessible and give you tools to measure success.",
+          "We are visual storytellers in appealing and captivating ways. By combining business and marketing strategies, we inspire audiences to take action and drive real results.",
+        ]}
+        alt="Someone placing photos on a wall"
+        mobile={{
+          src: "/images/about/mobile/image-real-deal.jpg",
+          width: 375,
+          height: 320,
+        }}
+        tablet={{
+          src: "/images/about/tablet/image-real-deal.jpg",
+          width: 689,
+          height: 320,
+        }}
+        desktop={{
+          src: "/images/about/desktop/image-real-deal.jpg",
+          width: 476,
+          height: 640,
+        }}
+        imgDirection="right"
+      />
     </>
   );
 }
