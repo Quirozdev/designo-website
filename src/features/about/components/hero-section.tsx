@@ -3,7 +3,7 @@ import ArtDirectedSVG from "@/shared/components/art-directed-svg";
 
 export default function HeroSection() {
   return (
-    <section className="bg-peach flex flex-col overflow-hidden md:mx-10 md:rounded-2xl xl:flex-row-reverse xl:items-center">
+    <section className="bg-peach -mb-30 flex flex-col overflow-hidden md:mx-10 md:mb-auto md:rounded-2xl xl:flex-row-reverse xl:items-center">
       <ArtDirectedImage
         alt="People working together with laptops, tablets and notebooks"
         sizes="(min-width: 80rem) 476px, (min-width: 48rem) 689px, 100vw"
