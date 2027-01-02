@@ -18,6 +18,7 @@ export default function DoNotUseThisMapDirectlyUseMap({
     <MapContainer
       center={[lat, lng]}
       zoom={13}
+      zoomControl={false}
       scrollWheelZoom={true}
       className="h-80 w-full md:h-81.5 md:rounded-2xl xl:max-w-87.5"
     >
