@@ -22,7 +22,7 @@ export default function AboutSection({
   return (
     <section
       className={cn(
-        "bg-light-peach/20 flex flex-col overflow-hidden md:mx-10 md:rounded-2xl xl:items-center",
+        "bg-light-peach/15 flex flex-col overflow-hidden md:mx-10 md:rounded-2xl xl:items-center",
         imgDirection === "left" && "xl:flex-row",
         imgDirection === "right" && "xl:flex-row-reverse",
       )}

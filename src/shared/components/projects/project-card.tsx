@@ -5,7 +5,7 @@ type Props = Project;
 
 export default function ProjectCard({ img, title, description }: Props) {
   return (
-    <article className="bg-light-peach/20 hover:bg-peach group flex cursor-pointer flex-col gap-x-8 gap-y-8 rounded-2xl md:max-h-77.5 md:flex-row xl:max-h-none xl:flex-col">
+    <article className="bg-light-peach/15 hover:bg-peach group flex cursor-pointer flex-col gap-x-8 gap-y-8 rounded-2xl md:max-h-77.5 md:flex-row xl:max-h-none xl:flex-col">
       <Image
         src={img.src}
         alt={img.src}
